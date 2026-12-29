@@ -1,0 +1,6 @@
+{
+  "name": "ParikshaPath",
+  "description": "Free chapter-wise embedded video and playlist library for Railway, Police, SSC, and Army competitive exams across all subjects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
